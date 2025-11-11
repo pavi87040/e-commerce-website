@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DreamSpark - Empower Your Ideas</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+    body{background:#fdfdfd;color:#222;overflow-x:hidden;}
+
+    /* ===== Header ===== */
+    header{
+      position:sticky;top:0;z-index:1000;
+      background:linear-gradient(90deg,#ff6bcb,#845ec2);
+      display:flex;justify-content:space-between;align-items:center;
+      padding:1rem 2rem;color:white;
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+    }
+    header h1{font-size:1.8rem;letter-spacing:1px;}
+    nav a{
+      text-decoration:none;color:white;margin:0 1rem;
+      font-weight:500;transition:0.3s;
+    }
+    nav a:hover{color:#ffe;}
+    
+    /* ===== Hero Section ===== */
+    .hero{
+      background:linear-gradient(135deg,#845ec2,#ff6bcb,#f9f871);
+      color:white;text-align:center;
+      padding:6rem 2rem;
+      background-size:400% 400%;
+      animation:gradientMove 10s ease infinite;
+    }
+    @keyframes gradientMove{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+    .hero h1{font-size:3rem;margin-bottom:1rem;}
+    .hero p{max-width:700px;margin:auto;font-size:1.2rem;}
+    .hero button{
+      margin-top:2rem;padding:0.8rem 1.8rem;font-size:1rem;
+      background:white;color:#845ec2;font-weight:700;
+      border:none;border-radius:8px;cursor:pointer;
+      transition:.3s;
+    }
+    .hero button:hover{background:#222;color:#fff;}
+    
+    /* ===== Section ===== */
+    section{padding:4rem 2rem;max-width:1100px;margin:auto;}
+    h2{font-size:2rem;margin-bottom:1.5rem;text-align:center;color:#845ec2;}
+
+    /* ===== About ===== */
+    .about{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;}
+    .about img{width:100%;border-radius:12px;}
+    .about p{line-height:1.7;}
+
+    /* ===== Services ===== */
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;margin-top:2rem;}
+    .card{
+      background:linear-gradient(145deg,#ff9671,#ffc75f);
+      padding:1.5rem;border-radius:15px;color:#222;
+      box-shadow:0 4px 15px rgba(0,0,0,0.1);
+      transition:.3s;
+    }
+    .card:hover{transform:translateY(-6px);}
+
+    /* ===== Orders ===== */
+    .order-form{
+      background:linear-gradient(135deg,#00c9a7,#92fe9d);
+      padding:2rem;border-radius:15px;color:#222;margin-top:2rem;
+    }
+    form{display:flex;flex-direction:column;gap:1rem;}
+    input,textarea{
+      padding:0.8rem;border:none;border-radius:8px;font-size:1rem;
+      outline:none;
+    }
+    button.submit{
+      background:#845ec2;color:white;font-weight:700;
+      padding:0.8rem;border:none;border-radius:8px;cursor:pointer;
+      transition:.3s;
+    }
+    button.submit:hover{background:#ff6bcb;}
+
+    /* ===== Reviews ===== */
+    .reviews{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:1.5rem;margin-top:2rem;
+    }
+    .review{
+      background:#fff;border-radius:12px;padding:1.2rem;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:.3s;
+    }
+    .review:hover{transform:translateY(-4px);}
+    .review h4{color:#ff6bcb;}
+    .stars{color:#facc15;}
+
+    /* ===== Footer ===== */
+    footer{
+      background:linear-gradient(90deg,#ff6bcb,#845ec2);
+      color:white;text-align:center;padding:2rem;
+    }
+    .socials a{
+      margin:0 0.6rem;color:white;text-decoration:none;font-weight:bold;
+      transition:0.3s;
+    }
+    .socials a:hover{color:#ffe;}
+
+    @media(max-width:768px){
+      .about{grid-template-columns:1fr;}
+      .hero h1{font-size:2.2rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>DreamSpark</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#orders">Orders</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <h1>Empowering Your Digital Dreams</h1>
+    <p>DreamSpark helps businesses grow with creativity, innovation, and technology. We build websites that shine and brands that inspire.</p>
+    <button onclick="scrollToSection('services')">Explore Services</button>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <h2>About DreamSpark</h2>
+    <div class="about">
+      <div>
+        <p>Founded in 2020, DreamSpark is a creative digital agency that blends technology and imagination. We specialize in modern web solutions, brand building, and creative marketing.</p>
+        <p>Our team of passionate developers, designers, and strategists is dedicated to transforming your ideas into engaging digital experiences.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="Team">
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Custom responsive websites built for speed, beauty, and impact.</p>
+      </div>
+      <div class="card">
+        <h3>App Design</h3>
+        <p>Intuitive and creative designs for mobile and desktop platforms.</p>
+      </div>
+      <div class="card">
+        <h3>Brand Marketing</h3>
+        <p>We craft stories that connect brands to audiences emotionally.</p>
+      </div>
+      <div class="card">
+        <h3>SEO & Strategy</h3>
+        <p>Boost your visibility with smart optimization and strategy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Orders ===== -->
+  <section id="orders">
+    <h2>Place Your Order</h2>
+    <div class="order-form">
+      <form id="orderForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="details" rows="4" placeholder="Project Details..." required></textarea>
+        <button class="submit" type="submit">Submit Order</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+      <div class="review">
+        <p>“DreamSpark built our entire online store in record time — amazing design and fast delivery!”</p>
+        <h4>- Ananya, CEO of BloomCo</h4>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="review">
+        <p>“Great communication and creativity. They made my brand look professional and fresh.”</p>
+        <h4>- Rahul, Freelancer</h4>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="review">
+        <p>“Loved the colors and animations! It feels premium yet easy to use.”</p>
+        <h4>- Sneha, Startup Founder</h4>
+        <div class="stars">★★★★☆</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact / Footer ===== -->
+  <footer id="contact">
+    <h3>Contact DreamSpark</h3>
+    <p>📧 Email: info@dreamspark.com | ☎️ Phone: +91 98765 43210</p>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+    </div>
+    <p style="margin-top:1rem;">© 2025 DreamSpark — All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id){
+      document.getElementById(id).scrollIntoView({behavior:'smooth'});
+    }
+    document.getElementById('orderForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      alert('Thank you '+document.getElementById('name').value+'! Your order has been received.');
+      e.target.reset();
+    });
+  </script>
+
+</body>
+</html>
